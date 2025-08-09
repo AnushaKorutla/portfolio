@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/223e7db16e.js" crossorigin="anonymous"></script>
+</head>
+<body>
+   <div id="header">
+    <div class="container">
+        <nav>
+            <img src=logo.jpeg alt="logo" style="width: 100px; height: 100px;">
+            <ul id="sidemenu">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <i class="fas fa-circle-xmark" onclick="closemenu()"></i>
+            </ul>
+            <i class="fas fa-bars" onclick="openmenu()"></i>
+        </nav>
+        <div class="header-text">
+            <p>Full Stack Trainee</p>
+            <h1>Hi, I'm <span>Anusha </span>from Hyderabad</h1>
+        </div>
+    </div>
+ <!------------ about ------------->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="anusha.jpeg">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About me</h1>
+                    <p>I have completed my training in front-end technologies like HTML, CSS, JavaScript, and React. This has helped me build a strong foundation in creating responsive, user-friendly interfaces and dynamic web pages. I am now comfortable turning design ideas into interactive websites that provide a smooth user experience. I am excited to keep learning and move on to mastering the back-end parts of the stack, so I can build complete, full-fledged web applications I am always keen to learn more and improve in web development.</p>
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('projects')">Projects</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>HTML</span>
+                                <br>Used to structure and format content for display in web browsers.</li>
+                            <li><span>CSS</span>
+                                <br>Used to style and layout web pages </li>
+                            <li><span>Java Script</span>
+                                <br>Used to add interactivity and dynamic behavior to websites</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="projects">
+                        <ul>
+                            <li><span>ProductApp E-commerece interface</span>
+                                <br>Designed and Developed a responsive registration form and product listing page</li>
+                            <li><span>Dynamic Quiz App</span>
+                                <br>Designed and Developed an interactive  quiz application </li>
+                            <li><span>Automated Hand writing paper evalution</span>
+                                <br>Designed a deep learning- based OCR system to automatically evaluate handwritten exam papers </li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>2023-2024</span>
+                                <br>Masters in computer applications</li>
+                            <li><span>2020-2023</span>
+                                <br>Bachelors in computer science</li>
+                            <li><span>2018-2020</span>
+                                <br>Intermediate</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<!------------ services ------------->
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Web Development</h2>
+                    <p>Designing, developing, and maintaining responsive and user-friendly websites using modern technologies like HTML, CSS, JavaScript, and frameworks such as React</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-diagram-project"></i>
+                    <h2>Project Management</h2>
+                    <p>Planning and executing projects, collaborating with teams, and ensuring timely delivery with quality results.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-chalkboard-user"></i>
+                    <h2> Continuous Learning</h2>
+                    <p>Staying up to date with the latest trends in web technologies and implementing best practices.</p>
+                    <a href="#">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!------- protfolio -------->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="project1.jpeg" style="width: 300px; height: 300px;">
+                    <div class="layer">
+                        <h3>Product App E-commerce</h3>
+                        <p>Developed a responsive registration and product page with validation and API-based search/filter using HTML, CSS, and JavaScript.</p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="project2.jpeg"style="width: 300px; height: 300px;">
+                    <div class="layer">
+                        <h3>Dynamic Ouiz App</h3>
+                        <p>Developed a responsive quiz application using HTML, CSS, and JavaScript with dynamic questions, real-time validation, and interactive user feedback.</p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="project3.jpeg" style="width: 300px; height: 300px;">
+                    <div class="layer">
+                        <h3>Automated Hand Writing Exam Paper Evalution</h3>
+                        <p>Built a deep learning OCR system to auto-evaluate handwritten exam papers, improving grading accuracy and efficiency with Python and DL frameworks.</p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">See more</a>
+        </div>
+    </div>
+<!-- contact -->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact me</h1>
+                    <p><i class="fa-solid fa-square-envelope"></i>anushakorutla!@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i>8919422871</p>
+                    <div class="social-icons">
+                        <a href="http://linkedin.com"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="http://instagram.com"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="http://whatsapp.com"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                    <a href="Anusha.pdf" download class="btn btn2">Download resume</a>
+                </div>
+                <div class="contact-right">
+                    <form>
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="copy-right">
+            <p>Created by Anusha Korutla<i class="fa-solid fa-face-smile"></i></p>
+        </div>
+    </div>
+   </div>
+    
+   <script>
+    var tablinks = document.getElementsByClassName("tab-links")
+    var tabcontents = document.getElementsByClassName("tab-contents")
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link")
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab")
+        }
+        event.currentTarget.classList.add("active-link")
+        document.getElementById(tabname).classList.add("active-tab")
+    }
+   </script> 
+   <script>
+    var sidemenu = document.getElementById("sidemenu");
+    function openmenu(){
+        sidemenu.style.right="0";
+    }
+    function closemenu(){
+        sidemenu.style.right="-200px";
+    }
+
+   </script>
+</body>
+</html>
